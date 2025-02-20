@@ -1,0 +1,7 @@
+Welcome to the OMI Metaverse wiki! This is an experiment in documenting the components required to build the Metaverse in meta, fractal, cascading levels of detail. The main objective is as an information source, and to unpack how complex it is to build the Metaverse; that it is not possible for a single person or group to build it. 
+
+We hope that the wiki can also showcase what projects are out there, and what components they are focused on, and in this way communicate that everyone's views are valuable. Through showing the context of projects within the wider framework of building the Metaverse, we hope this can illustrate the connection between perhaps incompatible views as a function of where they are coming from. In this way we intend this wiki to also serve a facilitative function. That's why it is open for anyone to contribute and you are encouraged to add your projects where they are relevant.
+
+Please note: We do reserve the right to edit or delete content to maintain community standards, but we will try our best to engage with the creators before making such decisions. Please consider our engagement as a positive attempt to learn and grow together, rather than policing or censoring content.
+
+As this is an experiment, it may become dormant or fail. If successful and if it outgrows the github space it may be moved to a more public place. Please get in touch if the pages don't work for you.
