@@ -1,5 +1,3 @@
-# Navigating the Open Metaverse Landscape
-
 Welcome to this collaborative index for exploring the Open Metaverse.
 
 This wiki is designed as a community effort to map the diverse and evolving landscape of the Open Metaverse. Instead of focusing on fixed definitions, we aim to collaboratively explore key themes, diverse perspectives, and the building blocks that are shaping this emerging space.
