@@ -8,14 +8,14 @@ Open process (as described by [Brian Nosek of the Open Science Foundation](https
 Open process means working in a transparent way throughout the task, or the project's lifecycle, and through being transparent opens itself up to many evaluations, leading to versioned progress. This contrasts to the closed model, which is opaque while the work is in progress, and any publications are glimpses in time. Publications, or specifications or similar works are dichotomous in that they either get published in total or not at all, and if published, they are final. We believe the open metaverse should follow open process as well.
 
 Other terms:
-[Open Science](https://cnr.ncsu.edu/geospatial/news/2023/11/16/what-is-open-science/)
-Open Data
-open source –– software used in scientific research that is free to use and modify
-open data –– information either analyzed or produced (or both) by a research project
-open access –– research publications that are free to read
-open educational resources –– free and reusable teaching materials
-open methodology –– free, modifiable instructions for how to do or create something else
-open peer review –– transparent critique, and revision, of research reports submitted for publication in scientific journals
+* [Open Science](https://cnr.ncsu.edu/geospatial/news/2023/11/16/what-is-open-science/)
+* Open Data
+* open source –– software used in scientific research that is free to use and modify
+* open data –– information either analyzed or produced (or both) by a research project
+* open access –– research publications that are free to read
+* open educational resources –– free and reusable teaching materials
+* open methodology –– free, modifiable instructions for how to do or create something else
+* open peer review –– transparent critique, and revision, of research reports submitted for publication in scientific journals
 
 
 
