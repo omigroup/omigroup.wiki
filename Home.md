@@ -1,1 +1,1 @@
-Welcome to the omigroup wiki!
+Welcome to the [OMIgroup](https://omigroup.org/) wiki!
