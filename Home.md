@@ -18,7 +18,7 @@ Participants contribute their own views on their own pages, listed in this [part
 
 ## Different doors into the metaverse rabbithole:
 The metaverse can be approached and interpreted in different ways. Many contexts overlap (link to the same wiki pages, for example), and starting from different starting points can give a lot of insight. Consider this a "choose your own adventure" approach:
-[Navigating the Open Metaverse Landscape](https://github.com/omigroup/omigroup/wiki/Navigating-the-Open-Metaverse-Landscape) takes the outset from a viewpoint of collaboratively exploring key themes and diverse perspectives.
+- [Navigating the Open Metaverse Landscape](https://github.com/omigroup/omigroup/wiki/Navigating-the-Open-Metaverse-Landscape) takes the outset from a viewpoint of collaboratively exploring key themes and diverse perspectives.
 - from a viewpoint of technical systems architecture
 - social participation angle
 - some other angle - maybe decentralised, or localised
