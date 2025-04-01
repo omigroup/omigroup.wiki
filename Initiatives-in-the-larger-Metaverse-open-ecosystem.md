@@ -13,3 +13,52 @@ Membership is free for a limited time: you are welcome to join for FREE before w
 URL: XRGUILD.org
 contact in OMI: evo and keyframe
 
+# [Metaverse Standards Forum (MSF)](https://metaverse-standards.org/)
+![image](https://github.com/user-attachments/assets/7c587d05-089d-4cc1-bf85-36acf20c4bf2)
+
+Where Leading Standards Organizations and Companies Cooperate to Foster Interoperability Standards for an Open Metaverse.
+MSF is quite corporate focused, but OMI does have a membership and active members, to represent indie initiatives. If you get stuck as an indie please get in touch.
+[Several working groups](https://metaverse-standards.org/domain-groups/)
+
+URL: https://metaverse-standards.org/
+Contact in OMI: jin, evo, Roderick
+
+# [W3C](https://www.w3.org/)
+![image](https://github.com/user-attachments/assets/a74224eb-5d2f-43a8-b383-c48f2a97e840)
+
+The World Wide Web Consortium (W3C) develops [standards and guidelines](https://www.w3.org/standards/) to help everyone build a web based on the principles of [accessibility](https://www.w3.org/mission/accessibility/), [internationalization](https://www.w3.org/mission/internationalization/), [privacy](https://www.w3.org/mission/privacy/) and [security](https://www.w3.org/mission/security/).
+
+This is a huge organisation with many [useful groups](https://www.w3.org/groups/).
+
+We host the [Metaverse Interoperability Community Group](https://www.w3.org/community/metaverse-interop/)
+contact in OMI: indiebio
+contact in OMI: evo for below groups:
+https://www.w3.org/immersive-web/
+https://www.w3.org/TR/xaur/
+
+[OMA3](https://www.oma3.org/)
+![image](https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd)
+
+OMA3 is a collaboration of Web3 metaverse platform creators. Their goal is to ensure virtual land, digital assets, ideas, and services are highly interoperable between platforms and transparent to all communities. OMA3 is open to all Web3 metaverse builders.
+
+URL: https://www.oma3.org/participation
+https://metaverse-standards.org/news/blog/metaverse-standards-forum-enters-liaison-agreement-with-oma3/
+Contact in OMI: Roderick.
+OMA3 is heavily focused on crypto. They have specific working groups, and often have calls for proposals. Meeting reports are public, and can be accessed through MSF. It is possible to register for free.
+
+## TODO
+todo:
+
+XRWomen
+
+Virtual Worlds Society
+VRARA: VR / AR Association
+https://www.thevrara.com/events
+Have local meetups
+contact in OMI: evo, keyframe
+
+XRSI
+Voices of VR
+AWE.live
+IEEE Spatial Web group
+
