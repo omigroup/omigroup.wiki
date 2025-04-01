@@ -1,6 +1,8 @@
 (adapted from the discussion page topic #492)
 
 # [Open Canvas Working Group](https://github.com/ocwg/)
+![image](https://github.com/user-attachments/assets/01e72d6a-9063-4f41-97eb-9656b596ecd1)
+
 The goal of the Open Canvas Working Group (OCWG) is to establish interoperability between different [infinite canvas tools](https://infinitecanvas.tools/).
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
