@@ -16,6 +16,9 @@ It's a participative blog-like vibe, showing a shared voice of OMI as a knowledg
 ## Participant pages
 Participants contribute their own views on their own pages, listed in this [participants blog](https://github.com/omigroup/omigroup/wiki/blogs-of-the-participants) page. some of these are work in progress discussions before they are polished and added to the wiki.
 
+## Wider initiatives in the Metaverse "Friends of OMI"
+[Initiatives in the larger Metaverse open ecosystem](https://github.com/omigroup/omigroup/wiki/Initiatives-in-the-larger-Metaverse-open-ecosystem)
+
 ## Different doors into the metaverse rabbithole:
 The metaverse can be approached and interpreted in different ways. Many contexts overlap (link to the same wiki pages, for example), and starting from different starting points can give a lot of insight. Consider this a "choose your own adventure" approach:
 - [Navigating the Open Metaverse Landscape](https://github.com/omigroup/omigroup/wiki/Navigating-the-Open-Metaverse-Landscape) takes the outset from a viewpoint of collaboratively exploring key themes and diverse perspectives.
