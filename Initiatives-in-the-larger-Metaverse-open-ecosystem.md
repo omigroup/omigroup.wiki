@@ -58,13 +58,15 @@ todo:
 
 XRWomen
 
-Virtual Worlds Society
+Virtual Worlds Museum
+Virtual World Society
 VRARA: VR / AR Association
 https://www.thevrara.com/events
 Have local meetups
 contact in OMI: evo, keyframe
 
 XRSI
+XR Association - https://xra.org/
 Voices of VR
 AWE.live
 IEEE Spatial Web group
