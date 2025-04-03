@@ -43,7 +43,8 @@ contact in OMI: evo for below groups:
 https://www.w3.org/immersive-web/
 https://www.w3.org/TR/xaur/
 
-[OMA3](https://www.oma3.org/)
+# [OMA3](https://www.oma3.org/)
+
 <img src="https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd" height=100px align=left>
 
 
@@ -51,6 +52,7 @@ OMA3 is a collaboration of Web3 metaverse platform creators. Their goal is to en
 
 URL: https://www.oma3.org/participation
 https://metaverse-standards.org/news/blog/metaverse-standards-forum-enters-liaison-agreement-with-oma3/
+
 Contact in OMI: Roderick.
 OMA3 is heavily focused on crypto. They have specific working groups, and often have calls for proposals. Meeting reports are public, and can be accessed through MSF. It is possible to register for free.
 
