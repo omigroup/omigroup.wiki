@@ -1,7 +1,9 @@
 (adapted from the discussion page topic #492)
 
 # [Open Canvas Working Group](https://github.com/ocwg/)
-<img src="https://github.com/user-attachments/assets/01e72d6a-9063-4f41-97eb-9656b596ecd1" width: 350px;">
+<img src="https://github.com/user-attachments/assets/01e72d6a-9063-4f41-97eb-9656b596ecd1" width=350px>
+
+
 
 The goal of the Open Canvas Working Group (OCWG) is to establish interoperability between different [infinite canvas tools](https://infinitecanvas.tools/).
 
