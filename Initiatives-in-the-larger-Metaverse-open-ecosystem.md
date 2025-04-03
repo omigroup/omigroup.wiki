@@ -3,14 +3,12 @@
 # [Open Canvas Working Group](https://github.com/ocwg/)
 <img src="https://github.com/user-attachments/assets/01e72d6a-9063-4f41-97eb-9656b596ecd1" height=100px align=left>
 
-
-
 The goal of the Open Canvas Working Group (OCWG) is to establish interoperability between different [infinite canvas tools](https://infinitecanvas.tools/).
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
 
 # [XRGuild](https://xrguild.org/)
-![image](https://github.com/user-attachments/assets/8738da7b-d795-4302-bd5e-0b252c9d2821)
+<img src="https://github.com/user-attachments/assets/8738da7b-d795-4302-bd5e-0b252c9d2821" height=100px align=left>
 
 The XR Guild is made of professionals working in Spatial Computing (including XR, AI and the Metaverse) who are dedicated to building products with the most ethical outcomes
 The XR Guild is committed to the idea that ethics lives in all of us -- designers, programmers, PMs, and CEOs
@@ -23,7 +21,7 @@ URL: XRGUILD.org
 contact in OMI: evo and keyframe
 
 # [Metaverse Standards Forum (MSF)](https://metaverse-standards.org/)
-![image](https://github.com/user-attachments/assets/7c587d05-089d-4cc1-bf85-36acf20c4bf2)
+<img src="https://github.com/user-attachments/assets/7c587d05-089d-4cc1-bf85-36acf20c4bf2" height=100px align=left>
 
 Where Leading Standards Organizations and Companies Cooperate to Foster Interoperability Standards for an Open Metaverse.
 MSF is quite corporate focused, but OMI does have a membership and active members, to represent indie initiatives. If you get stuck as an indie please get in touch.
@@ -33,7 +31,7 @@ URL: https://metaverse-standards.org/
 Contact in OMI: jin, evo, Roderick
 
 # [W3C](https://www.w3.org/)
-![image](https://github.com/user-attachments/assets/a74224eb-5d2f-43a8-b383-c48f2a97e840)
+<img src="https://github.com/user-attachments/assets/a74224eb-5d2f-43a8-b383-c48f2a97e840" height=100px align=left>
 
 The World Wide Web Consortium (W3C) develops [standards and guidelines](https://www.w3.org/standards/) to help everyone build a web based on the principles of [accessibility](https://www.w3.org/mission/accessibility/), [internationalization](https://www.w3.org/mission/internationalization/), [privacy](https://www.w3.org/mission/privacy/) and [security](https://www.w3.org/mission/security/).
 
@@ -46,7 +44,8 @@ https://www.w3.org/immersive-web/
 https://www.w3.org/TR/xaur/
 
 [OMA3](https://www.oma3.org/)
-![image](https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd)
+<img src="https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd" height=100px align=left>
+
 
 OMA3 is a collaboration of Web3 metaverse platform creators. Their goal is to ensure virtual land, digital assets, ideas, and services are highly interoperable between platforms and transparent to all communities. OMA3 is open to all Web3 metaverse builders.
 
