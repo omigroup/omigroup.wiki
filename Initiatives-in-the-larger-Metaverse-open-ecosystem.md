@@ -19,6 +19,8 @@ The OCWG is a working group of inifinite canvas tool builders and users who are 
 
 The VR/AR Association (VRARA) is an international organization designed to foster collaboration between XR, mixed reality, spatial computing, and artificial intelligence (AI) solution providers and end-users that accelerates growth, fosters research and education, helps develop industry best practices, connects member organizations and promotes the services of member companies.
 
+They have local meetups, Contact in OMI: evo, keyframe
+
 # [XRGuild](https://xrguild.org/)
 <img src="https://github.com/user-attachments/assets/8738da7b-d795-4302-bd5e-0b252c9d2821" height=100px align=left>
 
@@ -31,6 +33,11 @@ Membership is free for a limited time: you are welcome to join for FREE before w
 
 URL: XRGUILD.org
 contact in OMI: evo and keyframe
+
+# [XR Association](https://xra.org/)
+<img src="https://github.com/user-attachments/assets/6a1446c3-8111-4d72-8e0b-4366e0651b58" height=100px align=left>
+
+XRA promotes the responsible development and thoughtful advancement of virtual, augmented and mixed reality. The XR Association represents the broad ecosystem of the XR industry including headset manufacturers, technology platforms, component and peripheral companies, internet infrastructure companies, enterprise solution providers, and corporate end-users.
 
 # [Metaverse Standards Forum (MSF)](https://metaverse-standards.org/)
 <img src="https://github.com/user-attachments/assets/7c587d05-089d-4cc1-bf85-36acf20c4bf2" height=100px align=left>
@@ -57,8 +64,7 @@ https://www.w3.org/TR/xaur/
 
 # [OMA3](https://www.oma3.org/)
 
-<img src="https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd" height=100px align=left>
-
+<img src="https://github.com/user-attachments/assets/17ae52db-471a-40f9-b206-c80930d2f6dd" height=80px align=left>
 
 OMA3 is a collaboration of Web3 metaverse platform creators. Their goal is to ensure virtual land, digital assets, ideas, and services are highly interoperable between platforms and transparent to all communities. OMA3 is open to all Web3 metaverse builders.
 
@@ -73,15 +79,9 @@ todo:
 
 XRWomen
 
-
 Virtual World Society
 
-https://www.thevrara.com/events
-Have local meetups
-contact in OMI: evo, keyframe
-
 XRSI
-XR Association - https://xra.org/
 Voices of VR
 AWE.live
 IEEE Spatial Web group
