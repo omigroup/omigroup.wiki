@@ -64,6 +64,7 @@ The global collective of women in spatial computing.
 
 XR Women is a pioneering global community, dedicated to empowering women in the fast-evolving realms of emerging technologies such as XR (Extended Reality), AI (Artificial Intelligence), and the metaverse. 
 
+Weekly, we convene in virtual worlds, creating a dynamic platform for women to connect, collaborate, and learn from one another. Our 150+ metaverse events over 3 years have showcased inspiring women from diverse verticals within the immersive technology industry, underscoring the crucial role they play in shaping the future of technology.
 
 # [XR Association](https://xra.org/)
 <img src="https://github.com/user-attachments/assets/6a1446c3-8111-4d72-8e0b-4366e0651b58" height=100px align=left>
@@ -107,9 +108,9 @@ OMA3 is heavily focused on crypto. They have specific working groups, and often 
 
 ### TODO
 
-XRWomen
-
 Voices of VR
+
+How should these be listed? Do we at some point categorise them? Or qualify who can be listed here?
 
 
 
