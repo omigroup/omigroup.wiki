@@ -1,7 +1,7 @@
 (adapted from the discussion page topic #492)
 
 # [Virtual Worlds Museum](https://www.virtualworlds.museum/)
-<img src="https://github.com/user-attachments/assets/52f422ed-2c40-4135-9ac6-02609e22e9a4" height=100px align=left background-color=white>
+<img src="https://github.com/user-attachments/assets/bdf8ddc8-5724-4780-a612-8def63e019b8" height=100px align=left>
 
 The Virtual Worlds Museum's vision is to enrich knowledge, ignite interest, and provide information to those who seek to learn more about immersive worlds. This is accomplished by preserving the history of virtual worlds, clarifying terminologies through interactive Exhibits, and creating programs about immersive ecosystems.
 As a proponent of upstanding XR practices, the digital museum also promotes ethical technological innovation and community building. The Virtual Worlds Museum serves as a hub for exploration of the ever-evolving virtual world landscape through various websites, immersive exhibits, Discord channels, and platform partnerships.
