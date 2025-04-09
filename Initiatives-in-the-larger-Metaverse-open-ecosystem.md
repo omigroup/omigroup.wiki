@@ -36,6 +36,14 @@ The VR/AR Association (VRARA) is an international organization designed to foste
 
 They have local meetups, Contact in OMI: evo, keyframe
 
+# [XRSI](https://xrsi.org/) and [XRSI EU](https://xrsi.eu/)
+
+Human Intelligence In The Loop
+
+<img src="https://github.com/user-attachments/assets/fa27857d-2764-4f57-bec3-87e75f0fbd09" height=100px align=left>
+
+X Reality Safety Intelligence – XRSI – is viewed by many stakeholders as a necessary component of proactively anticipating and addressing the safety, privacy, security, inclusion, human rights, and responsible innovation, challenges and establishing baseline standards in the emerging technology domain via its global network of researchers, advisors & experts.
+
 # [XRGuild](https://xrguild.org/)
 <img src="https://github.com/user-attachments/assets/8738da7b-d795-4302-bd5e-0b252c9d2821" height=100px align=left>
 
@@ -93,7 +101,6 @@ OMA3 is heavily focused on crypto. They have specific working groups, and often 
 
 XRWomen
 
-XRSI
 Voices of VR
 
 
