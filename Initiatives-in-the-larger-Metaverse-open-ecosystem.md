@@ -14,6 +14,11 @@ The goal of the Open Canvas Working Group (OCWG) is to establish interoperabilit
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
 
+# [VR/AR Association](https://www.thevrara.com/)
+<img src="https://github.com/user-attachments/assets/3c4dd0b6-6e57-45d1-86c3-e114395d0550" height=100px align=left>
+
+The VR/AR Association (VRARA) is an international organization designed to foster collaboration between XR, mixed reality, spatial computing, and artificial intelligence (AI) solution providers and end-users that accelerates growth, fosters research and education, helps develop industry best practices, connects member organizations and promotes the services of member companies.
+
 # [XRGuild](https://xrguild.org/)
 <img src="https://github.com/user-attachments/assets/8738da7b-d795-4302-bd5e-0b252c9d2821" height=100px align=left>
 
@@ -70,7 +75,7 @@ XRWomen
 
 
 Virtual World Society
-VRARA: VR / AR Association
+
 https://www.thevrara.com/events
 Have local meetups
 contact in OMI: evo, keyframe
