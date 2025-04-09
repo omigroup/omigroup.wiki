@@ -13,6 +13,12 @@ The goal of the Open Canvas Working Group (OCWG) is to establish interoperabilit
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
 
+# [Spatial Web Foundation - IEEE collaboration](https://spatialwebfoundation.org/)
+
+<img src="https://github.com/user-attachments/assets/0fff75e9-e529-4779-b77d-8e6b18770338" height=100px align=left>
+
+The Spatial Web Foundation (SWF) is dedicated to the development and implementation of socio-technical standards that will provide a safe and secure and interoperable foundation for the Spatial Web. These standards ensure that exponential technologies are not only technically robust but also socially beneficial, safe, compliant with existing laws, and in alignment with societal norms and values. SWF is a community of developers, creators, scientists, and innovators with a shared mission to enable a hyper-connected, contextually aware, ethically-aligned network of humans, machines, and artificial intelligence.
+
 # [Virtual World Society](https://www.virtualworldsociety.org/)
 
 <img src="https://github.com/user-attachments/assets/30f71d39-8377-49c7-8f24-40bcab8cce34" height=100px align=left>
@@ -89,5 +95,5 @@ Virtual World Society
 XRSI
 Voices of VR
 AWE.live
-IEEE Spatial Web group
+
 
