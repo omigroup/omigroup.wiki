@@ -1,3 +1,5 @@
+These are initiatives involved with growing the open metaverse. While we cannot endorse these or guarantee that they align to our values, we would like to shine a light on them. They are listed in no particular order. 
+
 # [Virtual Worlds Museum](https://www.virtualworlds.museum/)
 <img src="https://github.com/user-attachments/assets/bdf8ddc8-5724-4780-a612-8def63e019b8" height=100px align=left>
 
@@ -71,6 +73,12 @@ Weekly, we convene in virtual worlds, creating a dynamic platform for women to c
 
 XRA promotes the responsible development and thoughtful advancement of virtual, augmented and mixed reality. The XR Association represents the broad ecosystem of the XR industry including headset manufacturers, technology platforms, component and peripheral companies, internet infrastructure companies, enterprise solution providers, and corporate end-users.
 
+# [Voices of VR](https://voicesofvr.com/)
+
+<img src="https://github.com/user-attachments/assets/1b5fe51b-e7cc-40ce-a506-20fbdedde525" height=100px align=left>
+
+Since May 2014, Kent Bye has traveled around the world interviewing the pioneering artists, storytellers, and technologists driving the field of virtual & augmented reality. To date this effort has produced over 1200 Voices of VR podcasts. Kent is a philosopher, oral historian, & experiential journalist helping define the patterns of immersive storytelling, experiential design, & the ultimate potential of XR.
+
 # [Metaverse Standards Forum (MSF)](https://metaverse-standards.org/)
 <img src="https://github.com/user-attachments/assets/7c587d05-089d-4cc1-bf85-36acf20c4bf2" height=100px align=left>
 
@@ -112,5 +120,8 @@ Voices of VR
 
 How should these be listed? Do we at some point categorise them? Or qualify who can be listed here?
 
+How do we encourage others to add? Edit directly? Contact someone? For now, add a comment here: https://github.com/omigroup/omigroup/discussions/492
 
+Please add any initiatives you think may be relevant, in as much or as little detail as you wish - we can help fill in the blanks.
+This is a living document, there is no deadline to adding initiatives. This serves as a reference directory; we may highlight initiatives on social media, but will check in with them first.
 
