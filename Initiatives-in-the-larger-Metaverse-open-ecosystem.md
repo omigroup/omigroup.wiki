@@ -57,6 +57,14 @@ Membership is free for a limited time: you are welcome to join for FREE before w
 URL: XRGUILD.org
 contact in OMI: evo and keyframe
 
+# [XR Women](https://www.xrwomen.com/)
+The global collective of women in spatial computing.
+
+<img src="https://github.com/user-attachments/assets/0ae594de-f535-477b-955e-6995ecf5cd47" height=100px align=left>
+
+XR Women is a pioneering global community, dedicated to empowering women in the fast-evolving realms of emerging technologies such as XR (Extended Reality), AI (Artificial Intelligence), and the metaverse. 
+
+
 # [XR Association](https://xra.org/)
 <img src="https://github.com/user-attachments/assets/6a1446c3-8111-4d72-8e0b-4366e0651b58" height=100px align=left>
 
