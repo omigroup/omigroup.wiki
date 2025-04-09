@@ -116,8 +116,6 @@ OMA3 is heavily focused on crypto. They have specific working groups, and often 
 
 ### TODO
 
-Voices of VR
-
 How should these be listed? Do we at some point categorise them? Or qualify who can be listed here?
 
 How do we encourage others to add? Edit directly? Contact someone? For now, add a comment here: https://github.com/omigroup/omigroup/discussions/492
