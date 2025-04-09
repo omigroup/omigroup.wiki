@@ -6,13 +6,18 @@
 The Virtual Worlds Museum's vision is to enrich knowledge, ignite interest, and provide information to those who seek to learn more about immersive worlds. This is accomplished by preserving the history of virtual worlds, clarifying terminologies through interactive Exhibits, and creating programs about immersive ecosystems.
 As a proponent of upstanding XR practices, the digital museum also promotes ethical technological innovation and community building. The Virtual Worlds Museum serves as a hub for exploration of the ever-evolving virtual world landscape through various websites, immersive exhibits, Discord channels, and platform partnerships.
 
-
 # [Open Canvas Working Group](https://github.com/ocwg/)
 <img src="https://github.com/user-attachments/assets/01e72d6a-9063-4f41-97eb-9656b596ecd1" height=100px align=left>
 
 The goal of the Open Canvas Working Group (OCWG) is to establish interoperability between different [infinite canvas tools](https://infinitecanvas.tools/).
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
+
+# [Virtual World Society](https://www.virtualworldsociety.org/)
+
+<img src="https://github.com/user-attachments/assets/30f71d39-8377-49c7-8f24-40bcab8cce34" height=100px align=left>
+
+Virtual World Society navigates critical problems by empowering community-lead organizations to create solutions and experts solving the greatest challenges today with immersive and converging emerging technologies.
 
 # [VR/AR Association](https://www.thevrara.com/)
 <img src="https://github.com/user-attachments/assets/3c4dd0b6-6e57-45d1-86c3-e114395d0550" height=100px align=left>
