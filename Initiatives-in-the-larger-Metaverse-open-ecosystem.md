@@ -1,5 +1,3 @@
-(adapted from the discussion page topic #492)
-
 # [Virtual Worlds Museum](https://www.virtualworlds.museum/)
 <img src="https://github.com/user-attachments/assets/bdf8ddc8-5724-4780-a612-8def63e019b8" height=100px align=left>
 
@@ -12,6 +10,12 @@ As a proponent of upstanding XR practices, the digital museum also promotes ethi
 The goal of the Open Canvas Working Group (OCWG) is to establish interoperability between different [infinite canvas tools](https://infinitecanvas.tools/).
 
 The OCWG is a working group of inifinite canvas tool builders and users who are iterating on a standard to drive interoperability between a wide variety of infinite canvas tools.
+
+# [awe live](https://www.awexr.com/)
+the always on platform for the XR community to learn, connect & grow
+<img src="https://github.com/user-attachments/assets/e8e9455f-5595-46c9-86f3-393ad92bc8ec" height=100px align=left>
+
+AWE - Augmented World Expo®'s mission is to help the XR community advance Augmented Reality and Virtual Reality technology in order to further human progress. With the industry successfully reaching the milestone of 1 billion active users of AR in 2020, over the next decade AWE aims to guide the industry’s attention towards our own core objectives of enabling people across the globe to learn, connect and grow within the XR industry.
 
 # [Spatial Web Foundation - IEEE collaboration](https://spatialwebfoundation.org/)
 
@@ -85,15 +89,12 @@ https://metaverse-standards.org/news/blog/metaverse-standards-forum-enters-liais
 Contact in OMI: Roderick.
 OMA3 is heavily focused on crypto. They have specific working groups, and often have calls for proposals. Meeting reports are public, and can be accessed through MSF. It is possible to register for free.
 
-## TODO
-todo:
+### TODO
 
 XRWomen
 
-Virtual World Society
-
 XRSI
 Voices of VR
-AWE.live
+
 
 
