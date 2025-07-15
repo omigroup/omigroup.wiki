@@ -35,7 +35,8 @@ The metaverse: “A virtual worlds immersive that everyone can be connected to a
 ## indiebio
 <img align=left width="100" height="100" alt="indiebio_avatar" src="https://github.com/user-attachments/assets/58e2d886-4a2b-4b35-b57c-cbc94bd39131" />
 Not IT technical, incorrigible volunteer, perpetually a newb. I am interested in interoperability between different expert groups, and between our digital and physical worlds. My background is in biology, sanitation and urban water management. To me, the metaverse is an answer to the frustration of not being able to get data, and people, and things to work together. I believe the only way we can make things work is bottom-up, and open. 
-[LinkedIn](https://www.linkedin.com/in/indiebio/) | [blog](https://indiebio.co.za/blog/)
+
+[LinkedIn](https://www.linkedin.com/in/indiebio) | [blog](https://indiebio.co.za/blog)
 
 ## jimmy6dof
 
