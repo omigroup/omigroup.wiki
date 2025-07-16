@@ -39,6 +39,7 @@ Not IT technical, incorrigible volunteer, perpetually a newb. I am interested in
 [LinkedIn](https://www.linkedin.com/in/indiebio) | [blog](https://indiebio.co.za/blog)
 
 ## jimmy6dof
+Producing Spatial Natural Calm Ubiquitous Immersive Tangible Human Centered Embodied Experiences that make Real things Just Work Better-in-3D and VR/AR/MR/XR/Etc'R
 
 ## KEYFRAME
 
