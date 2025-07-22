@@ -62,7 +62,7 @@ An interconnected layer of data exchange that results in a generally cohesive ex
 ## Solo
 
 ## VAV1ST
-
+[own omi wiki page](https://github.com/omigroup/omigroup/wiki/VAV1ST)
 
 
 
