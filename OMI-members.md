@@ -6,8 +6,8 @@ Required question: What does interoperability mean to you?
 (work in progress, current active members added and up for review)
 
 ## Aaron
-interoperable 3D assets through glTF extensions.
-"The ideal vision of the metaverse is the equivalent of the world wide web but for 3D content instead of 2D, where there isn't one central authority, but rather a collection of standards that interoperate, so for example instead of HTML and CSS we would have glTF files which fulfill the role of structuring 3D content and providing a 'DOM', and anyone can make a virtual world that uses these standards just like anyone can build a website that uses HTML."
+<img align=left width="100" height="100" alt="aaronfranke_avatar" src="https://avatars.githubusercontent.com/u/1646875?v=4" />
+Interoperable 3D assets through glTF extensions. "The ideal vision of the metaverse is the equivalent of the world wide web but for 3D content instead of 2D, where there isn't one central authority, but rather a collection of standards that interoperate, so for example instead of HTML and CSS we would have glTF files which fulfill the role of structuring 3D content and providing a 'DOM', and anyone can make a virtual world that uses these standards just like anyone can build a website that uses HTML."
 
 ## Alexandra
 Metaverse = Universe upgrade.
