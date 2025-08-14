@@ -25,6 +25,7 @@ https://drive.google.com/file/d/114lvfycqBP4uaLZdySKbwoEo8FA157mn/view?usp=shari
 **3 parts**
 - [[Part 1 - definition of the Metaverse]]
 - [[Part 2 - metaverse-platforms]]
+https://github.com/omigroup/omigroup/wiki/Part-2-%E2%80%90-metaverse-platforms
 - [[Part 3 - the Metaverse emergence scenario]]
 
 ***
