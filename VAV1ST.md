@@ -9,9 +9,16 @@ All necessary basic functions.
 - telegram: https://t.me/vav1st
 - discord: VAV1ST
 - twitter: https://x.com/VAV1ST
+
 ***
 
 **metaverse-platform theory**
+- PDF
+https://drive.google.com/file/d/1uUmbQZ2nthLSbDbQw-Dp0JmhRuLMGFBM/view?usp=sharing
+- slides
+https://drive.google.com/file/d/114lvfycqBP4uaLZdySKbwoEo8FA157mn/view?usp=sharing
+
+***
 
 *criticism is actively welcomed*
 
