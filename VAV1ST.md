@@ -13,16 +13,15 @@ All necessary basic functions.
 
 **metaverse-platform theory**
 
-*still in the process of actively writing,
-criticism is actively welcomed.*
+*criticism is actively welcomed*
 
-*consists of 3 parts*
+**3 parts**
 - [[definition of the Metaverse]]
 - [[functions of metaverse-platforms]]
 - [[scenario for the emergence of the Metaverse]]
 
 ***
 
-presentation slides
+**presentation slides**
 
-![(presentation) metaverse theory EN excalidraw|250](https://github.com/user-attachments/assets/04c04a6d-c1b9-4880-8ad6-a7b132aae0a6)
+<img width="665" height="840" alt="презентация metaverse-теория перевод ver 4EN excalidraw" src="https://github.com/user-attachments/assets/f9d4850c-0a3a-43ad-8f56-91d83d8194c9" />
