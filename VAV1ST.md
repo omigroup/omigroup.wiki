@@ -16,9 +16,9 @@ All necessary basic functions.
 *criticism is actively welcomed*
 
 **3 parts**
-- [[definition of the Metaverse]]
-- [[functions of metaverse-platforms]]
-- [[scenario for the emergence of the Metaverse]]
+- [[Part 1 - definition of the Metaverse]]
+- [[Part 2 - functions of metaverse-platforms]]
+- [[Part 3 - scenario for the emergence of the Metaverse]]
 
 ***
 
