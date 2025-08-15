@@ -24,14 +24,10 @@ The greater the bandwidth:
 - Streaming video from external sources or between users  
 `(e.g., watching YouTube or screen sharing between users, similar to Discord)`  
 
-***
-
 ### Ultra-low latency (ping)
 Ultra-low latency (ping) is critical for games requiring very fast response  
 between users and the virtual world,  
 e.g., FPS — first-person shooters and other games with similar demands.  
-
-***
 
 ### Stable and continuous connection
 A stable and continuous connection means that  
