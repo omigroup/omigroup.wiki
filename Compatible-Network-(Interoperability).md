@@ -1,6 +1,8 @@
 <img width="200" height="360" alt="vav1st avatar vrchat" src="https://github.com/user-attachments/assets/804dd54e-d991-4b83-9a56-ac3318c4095c" />
 <img width="200" height="360" alt="vav1st avatar bonelab" src="https://github.com/user-attachments/assets/34b50364-c67a-4713-8db3-e8192cbcfe36" />
-<img width="200" height="360" alt="vav1st avatar resonite" src="https://github.com/user-attachments/assets/3fd074d5-4375-4538-bf8e-407328af3b91" />
+<img width="200" height="360" alt="vav1st avatar resonite" src="https://github.com/user-attachments/assets/3fd074d5-4375-4538-bf8e-407328af3b91" />  
+
+`my avatar in VRChat, Bonelab, Resonite`
 
 ## Compatible Network (Interoperability) 
 **Interoperability** – the ability to transfer any virtual content  
