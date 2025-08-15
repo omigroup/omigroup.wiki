@@ -1,9 +1,12 @@
-**VAV1ST** - VR-enthusiast, metaverse researcher, VRChat user.
-Co-founder of the club “Stars of the Metaverse”.
-Russian club of experts on VR and the Metaverse.
+<img width="150" height="150" alt="Space Rangers logo avatar" src="https://github.com/user-attachments/assets/aaf33bfc-eaf6-4c16-9160-9e22885c46eb" /> <img width="150" height="150" alt="vav1st old avatar masiro" src="https://github.com/user-attachments/assets/e5f6cbd5-7cf7-4d82-8371-d7019162f085" />
 
-In this blog, I describe my “metaverse platform theory”.
-An attempt to describe an ideal metaverse platform.
+**VAV1ST**  
+VR-enthusiast, metaverse researcher, VRChat user.  
+Co-founder of the club “Stars of the Metaverse”,  
+russian club of experts on VR and the Metaverse.  
+
+In this blog, I describe my “metaverse platform theory”.  
+An attempt to describe an ideal metaverse platform.  
 All necessary basic functions.
 
 - telegram: https://t.me/vav1st
