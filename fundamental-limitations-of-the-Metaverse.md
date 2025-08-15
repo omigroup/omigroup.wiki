@@ -10,7 +10,8 @@ what fundamental limitations exist in a virtual world?
 
 ## computational device power
 
-<img width="260" height="270" alt="PC" src="https://github.com/user-attachments/assets/9296b492-4178-4b2a-8a5b-e8f43639487b" />
+<img width="260" height="270" alt="PC" src="https://github.com/user-attachments/assets/f14e6785-1369-4a34-b437-c616741c63b1" />
+
 
 The higher the power of a computational device,  
 the more complex `(quantitatively and qualitatively)`  
