@@ -31,13 +31,13 @@ functions that facilitate convenient creation
 and strengthening of social connections between users  
 
 includes 4 sub-functions:  
--friends  
+- friends  
 ability to add friends  
--groups  
+- groups  
 ability to create/find thematic groups  
--event calendar  
+- event calendar  
 ability to track various virtual events  
--universal translator  
+- universal translator  
 ability to communicate with foreign users  
 ```
 
