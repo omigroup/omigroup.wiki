@@ -1,4 +1,4 @@
-# *Scenario 4* **One Metaverse to Rule Them All** – *proprietary and convergent*
+# Scenario 4 One Metaverse to Rule Them All – *proprietary and convergent*
 
 <img width="200" alt="Close Metaverse" src="https://github.com/user-attachments/assets/c32f532a-d506-4200-9ca6-ea5877b605c2" />
 
