@@ -18,6 +18,8 @@ The system will become the standard way to access and share digital content.
 The Open Metaverse will quickly replace the Internet,  
 although the Internet will still exist as a base content layer.
 
+***
+
 *Opinion*  
 At the moment, it is unlikely that the Metaverse will quickly replace the Internet.  
 Most likely, the implementation of this scenario will take many years and significant resources.
