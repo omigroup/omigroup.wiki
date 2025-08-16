@@ -30,12 +30,12 @@ will grow alongside them.
 
 ## What can be done now? 
 
+<img height="100" alt="Basis logo" src="https://github.com/user-attachments/assets/229c5d9f-45a1-402a-a374-b46db6a45083" />
+<img height="100" alt="V-Sekai logo" src="https://github.com/user-attachments/assets/eae677e4-1b92-4bfe-9450-0ece11f79a15" /> 
+
 1. Establish contact with developers of open metaverse platforms:  
 Basis and V-Sekai.  
 V-Sekai is a priority since it is built on an open game engine.  
-
-<img height="100" alt="Basis logo" src="https://github.com/user-attachments/assets/229c5d9f-45a1-402a-a374-b46db6a45083" />
-<img height="100" alt="V-Sekai logo" src="https://github.com/user-attachments/assets/eae677e4-1b92-4bfe-9450-0ece11f79a15" /> 
 
 2. Support these platform developers with various resources.  
 
