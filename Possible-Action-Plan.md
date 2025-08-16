@@ -42,7 +42,7 @@ V-Sekai is a priority since it is built on an open game engine.
 3. Implement all features described in Part 2 on these platforms,  
 considering scalability of the open Metaverse.  
 
-**And**
+**AND**
 
 4. Promote the plan for implementing the open Metaverse,  
 to recruit new supporters.
