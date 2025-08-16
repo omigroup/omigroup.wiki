@@ -33,7 +33,7 @@ By analyzing the mod catalog,
 it is possible to determine which mods are most in demand.  
 Further platform development can focus on  
 adding mods into the core platform  
-AND/OR
+AND/OR  
 creating the most convenient mod manager.  
 
 <img width="640" alt="factorio mod manager" src="https://github.com/user-attachments/assets/749820fc-b7e6-4ac4-83b9-f448f392054b" />
