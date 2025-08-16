@@ -44,9 +44,7 @@ ideally with an external computing unit
 could allow initial development of AR-Metaverse features,  
 similar to the short film *HYPER-REALITY*.
 
-***
-
-*why creating AR glasses is currently impossible*  
+### *why creating AR glasses is currently impossible*  
 `video analysis needed here`
 
 *Augmenting your World is hARd*  
