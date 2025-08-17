@@ -3,32 +3,36 @@
 `white cube from Blender in Resonite`
 
 ## props
+
 A virtual object that can be stored in a user’s "storage" `inventory`  
-with the following capabilities:  
-- transfer the object to another user  
-- spawn the object in the virtual world  
+with the following capabilities:
+
+- transfer the object to another user
+- spawn the object in the virtual world
 
 <img width="800" height="450" alt="инвентарь Garry's mod" src="https://github.com/user-attachments/assets/a10e8858-6965-47ef-9f80-5be74c7b5d31" />
 
 `Garry's Mod inventory`
 
-## examples of props  
+## examples of props
+
 Various functional objects,  
 video players, weapons, vehicles,  
-board games, etc.  
+board games, etc.
 
-`(want to insert a GIF here from Ready Player One showing Delorean spawn)`  
+`(want to insert a GIF here from Ready Player One showing Delorean spawn)`
 
 ## problem of prop interoperability
+
 At present, transferring props between different metaverse platforms  
 is possible only as 3D models without programmed functionality  
 `(if the platform even has the ability to create props as a feature)`.  
 That is, after transferring the 3D model, its functionality would need  
 to be reprogrammed from scratch in the programming language  
-used by the metaverse platform.  
+used by the metaverse platform.
 
-***
+---
 
 In the ideal case,  
 a metaverse platform should allow the creation or uploading  
-of any prop without restrictions.  
+of any prop without restrictions.

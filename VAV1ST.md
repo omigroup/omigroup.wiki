@@ -3,7 +3,7 @@
 **VAV1ST**  
 VR-enthusiast, metaverse researcher, VRChat user.  
 Co-founder of the club “Stars of the Metaverse”,  
-russian club of experts on VR and the Metaverse.  
+russian club of experts on VR and the Metaverse.
 
 In this blog, I describe my “metaverse platform theory”.  
 An attempt to describe an ideal metaverse platform.  
@@ -13,26 +13,28 @@ All necessary basic functions.
 - discord: VAV1ST
 - twitter: https://x.com/VAV1ST
 
-***
+---
 
 **metaverse-platform theory**
+
 - PDF
-https://drive.google.com/file/d/1uUmbQZ2nthLSbDbQw-Dp0JmhRuLMGFBM/view?usp=sharing
+  https://drive.google.com/file/d/1uUmbQZ2nthLSbDbQw-Dp0JmhRuLMGFBM/view?usp=sharing
 - slides
-https://drive.google.com/file/d/114lvfycqBP4uaLZdySKbwoEo8FA157mn/view?usp=sharing
+  https://drive.google.com/file/d/114lvfycqBP4uaLZdySKbwoEo8FA157mn/view?usp=sharing
 
-***
+---
 
-*criticism is actively welcomed*
+_criticism is actively welcomed_
 
 **3 parts**
+
 - [[Part 1 - definition of the Metaverse]]
 - [[Part 2 - metaverse-platforms]]
-https://github.com/omigroup/omigroup/wiki/Part-2-%E2%80%90-metaverse-platforms
-`need help with correcting links`
+  https://github.com/omigroup/omigroup/wiki/Part-2-%E2%80%90-metaverse-platforms
+  `need help with correcting links`
 - [[Part 3 - the Metaverse emergence scenario]]
 
-***
+---
 
 **presentation slides**
 

@@ -1,4 +1,4 @@
-# Scenario 3 Betaverse Unified – *proprietary and separated*
+# Scenario 3 Betaverse Unified – _proprietary and separated_
 
 <img width="200" alt="Betaverse" src="https://github.com/user-attachments/assets/7d70e9c6-abfe-4bed-a21a-11d2b1ba0070" />
 
@@ -39,8 +39,8 @@ as most people are satisfied with what Betaverses offer
 and don’t mind being locked into closed commercial ecosystems,  
 if that ensures uninterrupted functionality and instant gratification.
 
-***
+---
 
-*Opinion*  
+_Opinion_  
 This scenario, along with the previous one, largely reflects the current reality.  
 At present, the Metaverse consists of multiple closed metaverse platforms.

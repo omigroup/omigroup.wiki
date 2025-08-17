@@ -2,18 +2,19 @@
 
 <img width="320" alt="обложка статья The Future of the Metaverse" src="https://github.com/user-attachments/assets/91f76204-4dc9-4cc9-b0ab-42c418122ff4" />
 
-The information in Part 3 of the presentation is partially based on the article 
-*"The Future of the Metaverse"*.  
+The information in Part 3 of the presentation is partially based on the article
+_"The Future of the Metaverse"_.  
 A limitation of the article: inclusion of cryptocurrencies, Web3, and NFTs,  
 but if these elements are removed, the article becomes quite reasonable.
 
 The article examines 2 critical uncertainties:
+
 - openness vs. proprietary
 - convergence vs. separation
 
 <img width="320" alt="2 неопределенности Метавселенной" src="https://github.com/user-attachments/assets/11ff2c2b-7930-4285-b869-74a0f3116d37" />
 
-***
+---
 
 ## Openness vs. Proprietary
 
@@ -21,8 +22,8 @@ A universal Metaverse built on open protocols
 **OR**  
 several centralized, commercial, proprietary "Metaverses."
 
-### *Open Metaverse* 
- 
+### _Open Metaverse_
+
 In an open Metaverse, anyone can  
 access it and add content  
 without paying a commercial fee.  
@@ -38,7 +39,7 @@ and work on common standards,
 ensuring a high level of compatibility  
 between different services.
 
-### *Proprietary Metaverse*  
+### _Proprietary Metaverse_
 
 Competing proprietary Metaverses  
 have incompatible protocols  
@@ -61,12 +62,14 @@ The Metaverse will consist of one or several separate entities
 accessible via the Internet or apps,  
 where people enter for specific purposes.
 
-### *Convergence*  
+### _Convergence_
+
 The Metaverse becomes the dominant way to access the Internet.  
 VR/AR devices replace screens and keyboards,  
 providing deeper immersion in the virtual world.
 
-### *Separation*  
+### _Separation_
+
 The Internet remains the dominant interface for general online experience.  
 There are "betaverses" that allow users to immerse in a virtual world  
 and combine physical and virtual environments.  

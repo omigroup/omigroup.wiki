@@ -7,12 +7,14 @@
 
 In many metaverse platforms,  
 two approaches to content creation can be distinguished.  
-Developers implement either:  
-- an internal editor  
+Developers implement either:
 
-OR  
+- an internal editor
+
+OR
+
 - a game engine SDK  
-on which the metaverse platform is based.
+  on which the metaverse platform is based.
 
 ## problems of the internal editor
 
@@ -24,12 +26,12 @@ Developers create an internal editor under the pretext
 of minimizing the entry barrier for regular users to create content,  
 providing very simple tools to use within the platform.  
 This engages more users in learning and creating content,  
-but *the overall quality of content remains low*  
+but _the overall quality of content remains low_  
 due to the limitations of the platform’s primitive tools.
 
 As a core group of creators emerges,  
 who generate the most popular content,  
-new demands arise for adding new features to the internal editor.  
+new demands arise for adding new features to the internal editor.
 
 This process continues until the editor’s functionality reaches  
 the capabilities of modern editors  
@@ -39,7 +41,7 @@ Then developers face the question:
 why build their own Blender or Unity from scratch  
 when they can allow using and importing content directly from them?
 
-***
+---
 
 Another problem with internal editors  
 is the need to create tutorials for these tools  
@@ -50,14 +52,15 @@ is less beneficial for users,
 because, unlike Blender or Unity,  
 these skills remain applicable only within the given platform.
 
-## problems of game engine SDK  
+## problems of game engine SDK
 
 The main problem is a significantly higher entry barrier,  
-which can be compensated by:  
-- `potentially` higher quality of created content;  
-- the availability of many tutorials;  
+which can be compensated by:
+
+- `potentially` higher quality of created content;
+- the availability of many tutorials;
 - learning these skills is perceived more positively,  
-as they can be applied in other activities in the future.
+  as they can be applied in other activities in the future.
 
 However, convenience and the number of required actions  
 leave much to be desired.
@@ -69,7 +72,7 @@ leave much to be desired.
 A possible future solution could be  
 integrating the game engine interface into the metaverse platform.
 
-*example*  
+_example_  
 While in a virtual world,  
 we can turn on "edit mode".  
 This allows opening the Unity interface `(e.g., hierarchy, inspector)`  
@@ -101,12 +104,12 @@ This function should allow simply
 uploading any file to the virtual world  
 and synchronizing it among users.
 
-*example*  
+_example_  
 In Resonite, I can take any file from my desktop,  
 drag it into the Resonite window,  
 and the file will appear in the virtual world as an object for all users.
 
-*thoughts*  
+_thoughts_  
 Based on this, the "prop inventory" of virtual objects  
 can be stored on the user’s PC or in cloud storage (e.g., Google Drive).
 
@@ -132,7 +135,7 @@ remains closed or extremely difficult.
 If the Metaverse is implemented,  
 this function is essential.  
 If implementing it requires building a custom game engine from scratch,  
-we face the problem described in *problems of the internal editor*.  
+we face the problem described in _problems of the internal editor_.  
 Such a metaverse platform is more likely to remain niche  
 `Resonite currently faces these problems`
 
@@ -140,14 +143,15 @@ This means the function needs to be implemented
 on an open-source game engine  
 with a very large user base.
 
-***
+---
 
-*thoughts*  
+_thoughts_  
 Perhaps, based on this point,  
 a future metaverse platform (or Metaverse)  
 is a multiplayer game engine.
 
 Such metaverse platforms could be a new iteration of game engine development,  
-adding two fundamental new functions:  
-- the ability to edit the game in real time;  
+adding two fundamental new functions:
+
+- the ability to edit the game in real time;
 - the ability to edit the game in real-time multiplayer.

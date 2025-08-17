@@ -1,4 +1,4 @@
-# Scenario 2 Nerdverse – *open and separated*
+# Scenario 2 Nerdverse – _open and separated_
 
 <img width="200" alt="Nerdverse" src="https://github.com/user-attachments/assets/7f80e9f8-da11-4dc1-bf43-d60741125203" />
 
@@ -28,10 +28,10 @@ cutting-edge technologies are used by groups collaborating to create complex wor
 that offer highly realistic immersive experiences.
 
 ```
-optional:  
-For some users, such virtual worlds  
-become more important than reality,  
-and they spend every free minute exploring or enhancing their favorite world  
+optional:
+For some users, such virtual worlds
+become more important than reality,
+and they spend every free minute exploring or enhancing their favorite world
 and interacting with others in it.
 ```
 
@@ -41,8 +41,8 @@ Instead, users find workarounds or live with random errors and bugs.
 This instability also discourages newcomers  
 and keeps the Metaverse niche.
 
-***
+---
 
-*Opinion*  
+_Opinion_  
 At the moment, this scenario partially reflects reality,  
 but a fully open Metaverse has not yet been created.

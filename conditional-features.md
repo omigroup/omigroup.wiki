@@ -1,14 +1,15 @@
 # conditional features
 
 ## not all metaverse platforms have 4 basic features
+
 Not all applications that we can call metaverse platforms  
-possess the 4 basic features, considering the application of the *3 cubes rule*.
+possess the 4 basic features, considering the application of the _3 cubes rule_.
 
-*example*
+_example_
 
-In *VRChat*, there are no props.  
-In *Bonelab* without the *Fusion* mod, there is no multiplayer.  
-In *Fortnite*, there is no ability to create avatars or props,  
+In _VRChat_, there are no props.  
+In _Bonelab_ without the _Fusion_ mod, there is no multiplayer.  
+In _Fortnite_, there is no ability to create avatars or props,  
 and so on.
 
 ## the problem of modded games (or the Skyrim problem)
@@ -18,12 +19,13 @@ and so on.
 `Super Skyrim Bros`
 
 Many games have deep modification capabilities,  
-among which *TES V Skyrim* is probably the most famous.
+among which _TES V Skyrim_ is probably the most famous.
 
 Why do modded games, even possessing the same features,  
 not qualify as metaverse platforms?
 
 ## developer positioning of the application
+
 `(as a secondary feature in defining metaverse platforms)`
 
 It can be assumed that this depends on how  
@@ -44,5 +46,5 @@ among the oldest games is the first DOOM.
 Gamers have a certain demand  
 for all games to allow mod creation.
 
-Probably, one can consider that the *demand for mods* in games  
+Probably, one can consider that the _demand for mods_ in games  
 is (in a way) a demand for metaverse platforms?

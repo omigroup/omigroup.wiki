@@ -13,4 +13,3 @@ at the user's discretion.
 
 `I am in the world as a boot, in the avatar as a boot, holding a boot in my hands`  
 <img width="640" height="360" alt="3 ботинка" src="https://github.com/user-attachments/assets/cbf4d9ba-34d1-4c22-9f1b-a9fcbd9a3dd0" />
-

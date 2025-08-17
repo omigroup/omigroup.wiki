@@ -22,7 +22,7 @@ and so on.
 In VRChat, OSC and MIDI protocols can be used.  
 In Resonite, OSC and WebSocket protocols can be used.
 
-***
+---
 
 **OSC** (Open Sound Control) — a network protocol  
 designed for exchanging data between musical devices,  
@@ -33,7 +33,7 @@ but any parameters (numbers, strings, boolean values, etc.).
 Actively used by VRChat users  
 to connect various devices to avatars.
 
-***
+---
 
 **MIDI** (Musical Instrument Digital Interface) — a digital protocol  
 developed in the 1980s for exchanging data between  
@@ -43,7 +43,7 @@ OSC was created to expand MIDI capabilities,
 which is now considered outdated by many.  
 `example: how we used it when I worked at HPTX`
 
-***
+---
 
 **WebSocket** — a protocol for two-way communication  
 between a client (e.g., a browser) and a server over a single TCP connection.  
@@ -56,7 +56,7 @@ This protocol is actively used on the Resonite platform.
 
 Most popular types of devices connected to VRChat avatars: face tracking, 18+ devices.
 
-`EYETrackVR`  
+`EYETrackVR`
 
 <img width="300" alt="booth интерфейс" src="https://github.com/user-attachments/assets/bf97f75e-5c13-4bee-9aa1-a185da478b50" />
  

@@ -3,9 +3,14 @@
 - [[Nerdverse]]
 - [[Betaverse Unified]]
 - [[One Metaverse to Rule Them All]]
-***
+
+---
+
 - [[Scenario for the Emergence of the Metaverse]]
 - [[Possible Action Plan]]
-***
-*Additional*
+
+---
+
+_Additional_
+
 - [[Evolution of Game Engines]]

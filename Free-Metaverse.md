@@ -1,4 +1,4 @@
-# Scenario 1 Free Metaverse – *open and convergent*
+# Scenario 1 Free Metaverse – _open and convergent_
 
 <img width="200" alt="Free Metaverse" src="https://github.com/user-attachments/assets/b3634606-3041-48d7-9d50-89982ef99171" />
 
@@ -18,8 +18,8 @@ The system will become the standard way to access and share digital content.
 The Open Metaverse will quickly replace the Internet,  
 although the Internet will still exist as a base content layer.
 
-***
+---
 
-*Opinion*  
+_Opinion_  
 At the moment, it is unlikely that the Metaverse will quickly replace the Internet.  
 Most likely, the implementation of this scenario will take many years and significant resources.

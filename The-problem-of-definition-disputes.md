@@ -6,29 +6,31 @@
 
 There are many different definitions of the Metaverse.  
 Overall, if you read them all,  
-they talk about roughly the same thing.  
+they talk about roughly the same thing.
 
 ### the problem of definition disputes
+
 In 2022, there were active debates about what the Metaverse is,  
 often among people with little experience  
-in using such applications.  
+in using such applications.
 
 During that period of hype, the term "metaverse"  
 was used for almost anything,  
-just to attract attention.  
+just to attract attention.
 
 The main problem with such disputes —  
-they lead to nothing.  
+they lead to nothing.
 
-***
+---
 
-I believe it’s better to focus on the questions:  
-- how the Metaverse can function  
-- how it can be implemented at the current stage of technology  
+I believe it’s better to focus on the questions:
+
+- how the Metaverse can function
+- how it can be implemented at the current stage of technology
 
 It’s worth studying the experience of existing applications  
-both positive and negative and their features.  
+both positive and negative and their features.
 
 Based on this combined experience,  
 we can assume how a future Metaverse could function  
-and how difficult it would be to create.  
+and how difficult it would be to create.

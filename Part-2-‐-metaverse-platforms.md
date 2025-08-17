@@ -1,10 +1,14 @@
 - [[metaverse platforms]]
 - [[historical chronology of metaverse platforms]]
 - [[fundamental limitations of the Metaverse]]
-***
+
+---
+
 - [[signs of metaverse platforms]]
 - [[which platform can become the Metaverse]]
-***
+
+---
+
 - [[multiplayer]]
 - [[worlds]]
 - [[avatars]]
@@ -13,7 +17,9 @@
 - [[the interchangeability rule]]
 - [[conditional features]]
 - [[difference from computer games]]
-***
+
+---
+
 - [[social functions]]
 - [[game physics]]
 - [[economy]]
@@ -21,9 +27,13 @@
 - [[accessibility]]
 - [[mods]]
 - [[editing functions]]
-***
+
+---
+
 - [[open game engine]]
 - [[ability to create servers]]
 - [[open metaverse platform]]
-***
+
+---
+
 - [[AR-Metaverse]]

@@ -25,6 +25,6 @@ which can be classified as Nerdverse.
 
 <img width="640" alt="Pasted image 20250814105534" src="https://github.com/user-attachments/assets/398cb510-e377-438e-8914-aa8050ef5ec2" />
 
-*Open Metaverse* assumes the presence of open protocols and source code,  
-so the *Open Metaverse* can evolve from the *Nerdverse*,  
+_Open Metaverse_ assumes the presence of open protocols and source code,  
+so the _Open Metaverse_ can evolve from the _Nerdverse_,  
 provided it can be scaled for mass adoption.

@@ -1,4 +1,4 @@
-# Scenario 4 One Metaverse to Rule Them All – *proprietary and convergent*
+# Scenario 4 One Metaverse to Rule Them All – _proprietary and convergent_
 
 <img width="200" alt="Close Metaverse" src="https://github.com/user-attachments/assets/c32f532a-d506-4200-9ca6-ea5877b605c2" />
 
@@ -16,8 +16,8 @@ The fact that the Metaverse is proprietary
 does not concern most users,  
 who are accustomed to everything being proprietary.
 
-***
+---
 
-*Opinion*  
+_Opinion_  
 I assume that this scenario is unlikely in practice;  
 Scenario 3 is more realistic.

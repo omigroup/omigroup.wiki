@@ -7,11 +7,12 @@ Access to them is completely free, and a metaverse platform
 can generate revenue through the methods listed below,  
 taking a percentage from transactions or cashing out virtual currency.
 
-Revenue for closed metaverse platforms is needed to cover:  
-- server maintenance;  
-- employee salaries;  
+Revenue for closed metaverse platforms is needed to cover:
+
+- server maintenance;
+- employee salaries;
 - further platform development;  
-+other expenses.
+  +other expenses.
 
 ## internal currency
 
@@ -29,26 +30,26 @@ A metaverse platform can include an asset marketplace,
 adapted to the platform.
 
 The marketplace can appear as an interface-integrated classic marketplace  
-with global search and tags.  
+with global search and tags.
 
 <img width="640" height="580" alt="SecondLife marketpalce" src="https://github.com/user-attachments/assets/e9235c96-b115-4485-8d71-d2b6c1eff944" />
 
-***
+---
 
 `Booth and Gumroad are third-party marketplaces`  
-`actively used for trading VRChat avatars and other 3D assets`  
+`actively used for trading VRChat avatars and other 3D assets`
 
 <img width="640" height="320" alt="booth интерфейс" src="https://github.com/user-attachments/assets/c4699af8-fad5-4705-9e5c-32ba8f99fd3b" />
 
 <img width="640" height="320" alt="gumroad интерфейс" src="https://github.com/user-attachments/assets/8c223e8f-aa78-4dc3-9c95-6e80895eb8bc" />
 
-***
+---
 
-`world with 3D asset booths`  
+`world with 3D asset booths`
 
 <img width="640" height="480" alt="Avatar Museum VRChat" src="https://github.com/user-attachments/assets/a8b37dee-d854-4270-9ced-43dde09901ef" />
 
-***
+---
 
 ## donations
 
@@ -57,7 +58,7 @@ with global search and tags.
 Users can donate to another user either in real-time presence  
 or anytime by saving a link to their wallet.
 
-*example*  
+_example_  
 One-time donations can be made  
 during performers’ shows at various events.
 
@@ -68,7 +69,7 @@ during performers’ shows at various events.
 Users can make recurring donations,  
 automatically withdrawn monthly from their wallet.
 
-*example*  
+_example_  
 Subscription systems for certain services,  
 access to specific worlds, avatars, props, groups, or features.  
 Recurring donations allow long-term support for developers.
@@ -77,11 +78,11 @@ Recurring donations allow long-term support for developers.
 
 ## crowdfunding
 
-May potentially be combined with crowdfunding tools.  
+May potentially be combined with crowdfunding tools.
 
 <img width="200" height="200" alt="Kickstarter logo" src="https://github.com/user-attachments/assets/dc65d4b5-0eda-4f06-a701-c864e9cd9d15" />
 
-*example*  
+_example_  
 When an author presents an idea they want to implement  
 and requests to raise a certain amount.
 
@@ -99,18 +100,18 @@ Most popular worlds with high concurrent users
 can include third-party advertising  
 from other users.
 
-*example*  
+_example_  
 PopcornPalace monetizes through  
-a large amount of in-world advertising.  
+a large amount of in-world advertising.
 
 <img width="640" height="360" alt="VRChat реклама PopcornPalace" src="https://github.com/user-attachments/assets/0f0c3422-d57f-40c2-8987-cade30535ab3" />
 
 ## economy in an open Metaverse
 
-Economy in an open Metaverse implies the possibility of:  
+Economy in an open Metaverse implies the possibility of:
 
 1. Integrating third-party service interfaces  
-directly into the virtual world
+   directly into the virtual world
 
 i.e., all the above-mentioned DonationAlerts, Patreon, Kickstarter  
 interfaces are integrated into the virtual world or clients.

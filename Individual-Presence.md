@@ -3,18 +3,20 @@
 `ThrillSeeker ultimate VR setup`
 
 ## Individual Presence
+
 A user can enter the virtual world as an avatar  
-and interact with the virtual environment.  
+and interact with the virtual environment.
 
 ### Degree of immersion in virtual space
+
 The degree of immersion in virtual space
 increases progressively from:
 
 **Desktop:**  
 -third-person view  
--first-person view  
+-first-person view
 
 **VR:**  
 -VR headset+controllers  
 -additional peripherals  
-that enhance the level of immersion  
+that enhance the level of immersion

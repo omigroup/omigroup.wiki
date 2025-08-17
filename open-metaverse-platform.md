@@ -15,7 +15,7 @@ Overte - High Fidelity
 Basis - Unity  
 V-Sekai - Godot
 
-## anarchic Metaverse `hypothesis`  
+## anarchic Metaverse `hypothesis`
 
 <img width="400" alt="Pasted Image 20250604015408_569" src="https://github.com/user-attachments/assets/3cb6b4a7-7e21-4653-b1b5-b5569ebd5f48" />
 

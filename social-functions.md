@@ -11,10 +11,11 @@ establish and strengthen social connections between users.
 
 A user can  
 send a friend request to any other user.  
-After that, they can see if the friend is:  
-- online at the moment;  
-- in which virtual world they are;  
-- able to join or invite them;  
+After that, they can see if the friend is:
+
+- online at the moment;
+- in which virtual world they are;
+- able to join or invite them;
 
 and many other functions similar to regular social networks.
 
@@ -25,9 +26,10 @@ and many other functions similar to regular social networks.
 ## groups
 
 A user can create thematic groups,  
-and can:  
-- invite other users to the group;  
-- organize events within the group;  
+and can:
+
+- invite other users to the group;
+- organize events within the group;
 
 and more.
 
@@ -47,7 +49,7 @@ which events are happening at the moment
 and has the ability to join.  
 `bedres: this also implies the presence of a filtering and moderation system in search/catalog`
 
-*example:*  
+_example:_  
 `AltSpace event calendar example`  
 `Event calendar of "Morkovka"`
 
