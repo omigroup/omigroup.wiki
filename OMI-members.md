@@ -1,10 +1,6 @@
-These are some of our members.
-
 > `Please add your identifier, any information that you wish to link to, and please answer the questions: **"What does interoperability mean to you?" in one sentence, and/or, "what does the metaverse mean to you?" in once sentence.**
 
-
-
-
+These are some of our members:
 
 ## Aaron
 
