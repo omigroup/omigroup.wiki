@@ -71,6 +71,37 @@ An interconnected layer of data exchange that results in a generally cohesive ex
 ## Solo
 
 ## VAV1ST
+<img width="100" alt="Space Rangers logo avatar" src="https://github.com/user-attachments/assets/aaf33bfc-eaf6-4c16-9160-9e22885c46eb" /> 
+
+telegram: https://t.me/vav1st  
+discord: VAV1ST  
+twitter: https://x.com/VAV1ST  
+
+VR enthusiast, Metaverse researcher, VRChat user.
+
+I got VR for the first time in 2021.  
+He began actively studying the concept of the Metaverse in 2022,  
+during which time he collected and processed a large amount of information  
+in his knowledge base on VRChat, VR and the Metaverse.  
+
+I managed to work a little bit in the [HPTX studio](https://hptx.co/en)  
+as a project manager.  
+We digitized museum exhibitions,  
+did concerts and dance performances on VRChat.  
+
+In the spring of 2024, my friend  
+and I founded ["the Russian Metaverse Experts Club"](https://themetaversestar.carrd.co/),  
+where I gather specialists from various fields.  
+
+In the summer of 2025, he finished writing his major work on [the theory of metaverse platforms](https://github.com/omigroup/omigroup/wiki/VAV1ST),  
+in which he described his understanding of the Metaverse through  
+an ideal metaverse platform (a social virtual application),  
+and a possible scenario for how a Metaverse might appear based on this.  
+
+I plan to start giving free lectures on the Metaverse,  
+conduct guided tours on VRChat and Resonite.  
+The further goal of the club is to help implement  
+an open source Metaverse.  
 
 [own omi wiki page](https://github.com/omigroup/omigroup/wiki/VAV1ST)
 
