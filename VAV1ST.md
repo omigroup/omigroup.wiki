@@ -17,7 +17,7 @@ In the spring of 2024, my friend
 and I founded ["the Russian Metaverse Experts Club"](https://themetaversestar.carrd.co/),  
 where I gather specialists from various fields.  
 
-In the summer of 2025, he finished writing his major work on [the theory of metaverse platforms](https://github.com/omigroup/omigroup/wiki/VAV1ST),  
+In the summer of 2025, I finished writing his major work on [the theory of metaverse platforms](https://github.com/omigroup/omigroup/wiki/VAV1ST),  
 in which he described his understanding of the Metaverse through  
 an ideal metaverse platform (a social virtual application),  
 and a possible scenario for how a Metaverse might appear based on this.  
