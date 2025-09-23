@@ -1,4 +1,5 @@
 
-# MINDMAP OF THE METAVERSE
+# Building the Open Metaverse: Features, Challenges, and Pathways
+(OMI Wiki by VAV1ST)
 
-inset file.png
+UPLOAD & inset file.png
