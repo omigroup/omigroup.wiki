@@ -1,18 +1,18 @@
 ## OMI -- WikiWiki 
-[Wiki Home](Home.md)
-[Wiki About](Metaverse-wiki.md)
-[Metaverse Resources](Metaverse-resources.md)
-[Metaverse Ecosystem](Initiatives-in-the-larger-Metaverse-open-ecosystem.md)
-[Navigating the Landscape](Navigating-the-Open-Metaverse-Landscape.md)
-[How to shape a wiki Ppge](Suggested-guide-for-how-to-shape-a-page.md)
-[What is Open ?]('What-is-"Open"?.md')
+- [Wiki Home](Home.md)
+- [Wiki About](Metaverse-wiki.md)
+- [Metaverse Resources](Metaverse-resources.md)
+- [Metaverse Ecosystem](Initiatives-in-the-larger-Metaverse-open-ecosystem.md)
+- [Navigating the Landscape](Navigating-the-Open-Metaverse-Landscape.md)
+- [How to shape a wiki Ppge](Suggested-guide-for-how-to-shape-a-page.md)
+- [What is Open ?]('What-is-"Open"?.md')
 ---
-[OMI Member list](OMI-members.md)
-[OMI Member links](blogs-of-the-participants.md)
+- [OMI Member list](OMI-members.md)
+- [OMI Member links](blogs-of-the-participants.md)
 ---
 ## THE METAVERSE IN 3 PARTS
-[Intro](VAV1ST_intro.md)
-[Mind Map](MINDMAP-OF-THE-METAVERSE.md)
+- [Intro](VAV1ST_intro.md)
+- [Mind Map](MINDMAP-OF-THE-METAVERSE.md)
 ---
 * [Part-1 Definition of the Metaverse](Part-1---definition-of-the-Metaverse.md)
     * [About VAV1ST](About-Me.md)
@@ -62,7 +62,7 @@
     * [Scenario for the Emergence of the Metaverse](Scenario-for-the-Emergence-of-the-Metaverse.md)
     * [Possible Action Plan](Possible-Action-Plan.md)
 ---
-[Extra - Evolution of Games](Evolution-of-Game-Engines.md)
-[FAQ](FAQ.md)
-[Audio Podcasts]('Audio-Podcast-(NotebookLM)(EN).md')
+- [Extra - Evolution of Games](Evolution-of-Game-Engines.md)
+- [FAQ](FAQ.md)
+- [Audio Podcasts]('Audio-Podcast-(NotebookLM)(EN).md')
 ### FINIS
