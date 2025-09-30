@@ -23,11 +23,21 @@ Concise analysis on the metaverse and spatial computing. The Immersive Wire is a
 
 Matthew Ball is an investment and strategic advisor through his company Epyllion. His essays on metaverse related matters tend to be speculative and his work on the metaverse is mainly theoretical. His work should be interpreted as trying to push the industry to the future he sees, rather than reflecting on what is, which is on par for visionary investors, of course but not always reflecting technical reality.
 
-# [Openvoxels](https://mirror.xyz/openvoxels.eth)
+# [Not Boring by Packy McCormick](https://www.notboring.co/)
+
+<img src="https://github.com/user-attachments/assets/4f6e0a7a-0da0-461c-8c50-fe6206b955fa" width="100" align=left alt="Not Boring logo" />
+
+In-depth analyses of the tech and startup landscape, which frequently covers metaverse topics.
+&nbsp;  &nbsp;  
+&nbsp; 
+&nbsp; 
+&nbsp; 
+
+# [Openvoxels](https://paragraph.com/@openvoxels)
 
 <img src="https://github.com/user-attachments/assets/3a6d629e-0d65-4f14-b548-dd888668e016" width="100" align=left alt="openvoxels logo" />
 
-Metaverse interoperability lab started by M3, with a focus on open-source, blockchain and DAO related aspects of the metaverse. The site started as a way to document notes from Cryptovoxels: a virtual world on the Ethereum blockchain created by [Ben Nolan](https://twitter.com/bnolan). Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
+Metaverse interoperability lab started by M3, with a focus on open-source, blockchain and DAO related aspects of the metaverse. The site started as a way to document notes from Cryptovoxels: a virtual world on the Ethereum blockchain. It has since expanded, and topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
 
 
 
