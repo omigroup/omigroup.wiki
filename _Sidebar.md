@@ -4,6 +4,7 @@
 - [Wiki About](https://github.com/omigroup/omigroup/wiki/Metaverse-wiki)
 - [Metaverse Resources](https://github.com/omigroup/omigroup/wiki/Metaverse-resources)
 - [Metaverse Ecosystem](https://github.com/omigroup/omigroup/wiki/Initiatives-in-the-larger-Metaverse-open-ecosystem)
+- [Metaverse Newsletters](https://github.com/omigroup/omigroup/wiki/Metaverse-newsletters-directory)
 - [Navigating the Landscape](https://github.com/omigroup/omigroup/wiki/Navigating-the-Open-Metaverse-Landscape)
 - [How to shape a wiki Ppge](https://github.com/omigroup/omigroup/wiki/Suggested-guide-for-how-to-shape-a-page)
 - [What is Open ?](https://github.com/omigroup/omigroup/wiki/What-is-%22Open%22%3F)
