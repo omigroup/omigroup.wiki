@@ -2,7 +2,7 @@ A list of people doing things, sharing information related to the metaverse, lis
 
 # [All Things Haptics Newsletter](https://haptics.substack.com/)
 
-<img src="https://github.com/user-attachments/assets/1de2e4d0-3a57-4b78-9a74-e8ab1354bc66" height=100px align=left alt="All Things Haptic logo">
+<img src="https://github.com/user-attachments/assets/1de2e4d0-3a57-4b78-9a74-e8ab1354bc66" width=100px align=left alt="All Things Haptic logo">
 
 Tracking how haptics is changing the way technology interacts with us. Insight for product teams, designers, and early tech adopters. Every issue breaks down:
 - What’s launching – Devices, features, funding rounds, product releases
@@ -11,22 +11,34 @@ Tracking how haptics is changing the way technology interacts with us. Insight f
 
 # [Immersive Wire](https://www.immersivewire.com/)
 
-<img src="https://github.com/user-attachments/assets/2f83d0d0-f6cb-46d0-aa04-28f04fbe53d3" height=130px align=left alt="Immersive Wire logo">
+<img src="https://github.com/user-attachments/assets/2f83d0d0-f6cb-46d0-aa04-28f04fbe53d3" width=100px align=left alt="Immersive Wire logo">
 
 
 Concise analysis on the metaverse and spatial computing. The Immersive Wire is a UK-based website analysing the next generation of the internet. Read by senior leaders globally, it provides a no-nonsense and brief digest on the news that matters, with some analysis. Lead writer is [Tom Ffiske](https://www.tomffiske.co.uk/). Less active now but the archive is good, the content in this newsletter went beyond the hype.
 
+
+# [Matthew Ball](https://www.matthewball.co/the-metaverse)
+
+<img src="https://github.com/user-attachments/assets/de76c388-d283-463d-ae52-77ac28653d83" width="100" align=left alt="Epyllion logo" />
+
+Matthew Ball is an investment and strategic advisor through his company Epyllion. His essays on metaverse related matters tend to be speculative and his work on the metaverse is mainly theoretical. His work should be interpreted as trying to push the industry to the future he sees, rather than reflecting on what is, which is on par for visionary investors, of course but not always reflecting technical reality.
+
 # [Openvoxels](https://mirror.xyz/openvoxels.eth)
 
-<img src="https://github.com/user-attachments/assets/3a6d629e-0d65-4f14-b548-dd888668e016" height="100" align=left alt="openvoxels logo" />
+<img src="https://github.com/user-attachments/assets/3a6d629e-0d65-4f14-b548-dd888668e016" width="100" align=left alt="openvoxels logo" />
 
 Metaverse interoperability lab started by M3, with a focus on open-source, blockchain and DAO related aspects of the metaverse. The site started as a way to document notes from Cryptovoxels: a virtual world on the Ethereum blockchain created by [Ben Nolan](https://twitter.com/bnolan). Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
 
 
 
+
+
 &nbsp; 
 &nbsp; 
 &nbsp; 
+
+
+
 
 ***
 
