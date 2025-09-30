@@ -45,7 +45,7 @@ In-depth analyses of the tech and startup landscape, which frequently covers met
 
 Openvoxels is focused on open-source, blockchain and DAO related aspects of the metaverse. The site explores a way to build a metaverse internet archive, a way to build interoperability pipelines to preserve digital cultures. Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
 
-# [Tech won't save us](https://techwontsave.us/)
+# [Tech won't save us podcast](https://techwontsave.us/)
 
 <img src="https://github.com/user-attachments/assets/4908c761-385f-401d-8e6f-5ca6a0b7cf3a" width="100" align=left alt="tech won't save us logo" />
 
