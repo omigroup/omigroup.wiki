@@ -9,6 +9,12 @@ Tracking how haptics is changing the way technology interacts with us. Insight f
 - What’s buried in the archives – White papers, overlooked breakthroughs, foundational research 
 - What’s coming next(Premium) – Patent filings, hiring moves, and what they reveal about the future of haptics
 
+# [Disconnect](https://disconnect.blog/)
+
+<img src="https://github.com/user-attachments/assets/48e650c2-18c3-4351-9f70-9cb49cc26ad4" width=100px align=left alt="disconnect logo"/>
+
+"How tech shapes our world — without the boosterism and bootlicking." This newsletter explores the ideologies of tech’s increasing radicalized titans, the economic incentives that drive its top companies, and the movements pushing back on Silicon Valley’s power in jargon-free content. 
+
 # [Immersive Wire](https://www.immersivewire.com/)
 
 <img src="https://github.com/user-attachments/assets/2f83d0d0-f6cb-46d0-aa04-28f04fbe53d3" width=100px align=left alt="Immersive Wire logo">
@@ -37,10 +43,14 @@ In-depth analyses of the tech and startup landscape, which frequently covers met
 
 <img src="https://github.com/user-attachments/assets/3a6d629e-0d65-4f14-b548-dd888668e016" width="100" align=left alt="openvoxels logo" />
 
-Metaverse interoperability lab started by M3, with a focus on open-source, blockchain and DAO related aspects of the metaverse. The site started as a way to document notes from Cryptovoxels: a virtual world on the Ethereum blockchain. It has since expanded, and topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
+Openvoxels is focused on open-source, blockchain and DAO related aspects of the metaverse. The site explores a way to build a metaverse internet archive, a way to build interoperability pipelines to preserve digital cultures. Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
+
+# [Tech won't save us](https://techwontsave.us/)
+
+<img src="https://github.com/user-attachments/assets/4908c761-385f-401d-8e6f-5ca6a0b7cf3a" width="100" align=left alt="tech won't save us logo" />
 
 
-
+Tech Won’t Save Us isn’t simply about tearing down tech. Inspired by the Luddites, it examines how technological development is constrained by capitalist imperatives, which include controlling workers and commercializing everything. But it’s also interested in radical ideas for a better world, and how technology fits into those futures.
 
 
 &nbsp; 
