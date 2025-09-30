@@ -14,7 +14,7 @@ Tracking how haptics is changing the way technology interacts with us. Insight f
 <img src="https://github.com/user-attachments/assets/2f83d0d0-f6cb-46d0-aa04-28f04fbe53d3" height=130px align=left alt="Immersive Wire logo">
 
 
-Concise analysis on the metaverse and spatial computing. The Immersive Wire is a UK-based website analysing the next generation of the internet. Read by senior leaders globally, it provides a no-nonsense and brief digest on the news that matters, with some analysis. Lead writer is Tom Ffiske. Less active now but the archive is good, the content in this newsletter went beyond the hype.
+Concise analysis on the metaverse and spatial computing. The Immersive Wire is a UK-based website analysing the next generation of the internet. Read by senior leaders globally, it provides a no-nonsense and brief digest on the news that matters, with some analysis. Lead writer is [Tom Ffiske](https://www.tomffiske.co.uk/). Less active now but the archive is good, the content in this newsletter went beyond the hype.
 
 
 
