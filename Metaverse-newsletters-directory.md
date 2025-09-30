@@ -16,6 +16,11 @@ Tracking how haptics is changing the way technology interacts with us. Insight f
 
 Concise analysis on the metaverse and spatial computing. The Immersive Wire is a UK-based website analysing the next generation of the internet. Read by senior leaders globally, it provides a no-nonsense and brief digest on the news that matters, with some analysis. Lead writer is [Tom Ffiske](https://www.tomffiske.co.uk/). Less active now but the archive is good, the content in this newsletter went beyond the hype.
 
+# [Openvoxels](https://mirror.xyz/openvoxels.eth)
+
+<img src="https://github.com/user-attachments/assets/3a6d629e-0d65-4f14-b548-dd888668e016" height="100" align=left alt="openvoxels logo" />
+
+Metaverse interoperability lab started by M3, with a focus on open-source, blockchain and DAO related aspects of the metaverse. The site started as a way to document notes from Cryptovoxels: a virtual world on the Ethereum blockchain created by [Ben Nolan](https://twitter.com/bnolan). Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
 
 
 
