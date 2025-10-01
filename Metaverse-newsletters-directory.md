@@ -45,12 +45,21 @@ In-depth analyses of the tech and startup landscape, which frequently covers met
 
 Openvoxels is focused on open-source, blockchain and DAO related aspects of the metaverse. The site explores a way to build a metaverse internet archive, a way to build interoperability pipelines to preserve digital cultures. Topics include 3D web, Ethereum, WebXR, and metaverse interoperability. Content by [jin](https://github.com/madjin)
 
+# [Pluralistic](https://pluralistic.net/)
+<img src="https://github.com/user-attachments/assets/583e321e-acec-46fa-a1cb-a3dba8557584" width="100" align=left alt="enshittification logo" />
+
+Blog by Cory Doctorow, special advisor to the Electronic Frontier Foundation (eff.org), a non-profit civil liberties group that defends freedom in technology law, policy, standards and treaties. His latest book is a good summary of his work: Enshittification: Why Everything Suddenly Got Worse and What To Do About It.
+
 # [Tech won't save us podcast](https://techwontsave.us/)
 
 <img src="https://github.com/user-attachments/assets/4908c761-385f-401d-8e6f-5ca6a0b7cf3a" width="100" align=left alt="tech won't save us logo" />
-
-
 Tech Won’t Save Us isn’t simply about tearing down tech. Inspired by the Luddites, it examines how technological development is constrained by capitalist imperatives, which include controlling workers and commercializing everything. But it’s also interested in radical ideas for a better world, and how technology fits into those futures.
+
+# [VR Life Magazine](https://vr-lifemagazine.com/)
+
+<img src="https://github.com/user-attachments/assets/ea2f3ea2-6499-4ff3-82ad-b3d6fc811441" width="100" align=left alt="VR magazine logo" />
+
+Japanese online media outlet that focuses on VR and Metaverse culture. The writers are VR users and active participants in VR culture, and communicate the joy of virtual reality, focusing on VR, AR, and MR. 
 
 
 &nbsp; 
