@@ -45,6 +45,7 @@ The clear benefit to being hosted is not needing to create your own entity. The 
 
 ## Wishlist!
 - More accountants in the metaverse!! Accountants need to evaluate the categories of finances as it relates to the digital and XR, so some knowledge of this is beneficial. Can we create a wiki with people to contact or somehow help with these resources?
+  - Suggestion ([@funksoup](https://github.com/funksoup)): Create a partnership with a university wherein we could get 'fractional accountants' who are basically interns (maybe paid via a small stipend) that in exchange, can get credit through their university. My friend is an accounting professor at a university, and she's also involved with the innovation team there, so I'm betting they might be open to this.
 - A network of Fiscal Sponsors in all regions in the physical world, to work for whoever, where they are. I'm sortof thinking of post office savings things. Simple, near you. With our global network, some of us can champion each region. Probably by contacting a metaverse appropriate fiscal sponsor in their geographical region.
 
 ## TODO
