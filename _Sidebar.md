@@ -8,6 +8,7 @@
 - [Navigating the Landscape](https://github.com/omigroup/omigroup/wiki/Navigating-the-Open-Metaverse-Landscape)
 - [How to shape a wiki Ppge](https://github.com/omigroup/omigroup/wiki/Suggested-guide-for-how-to-shape-a-page)
 - [What is Open ?](https://github.com/omigroup/omigroup/wiki/What-is-%22Open%22%3F)
+- [Metaverse Money Matters](https://github.com/omigroup/omigroup/wiki/Metaverse-Money-Matters)
 ---
 - [OMI Member list](https://github.com/omigroup/omigroup/wiki/OMI-members)
 - [OMI Member links](https://github.com/omigroup/omigroup/wiki/blogs-of-the-participants)
